@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "pritija",
+        "email": "pritija@gmail.com",
+        "password": "$2y$10$yVjGgf.Dtczhn1I\/fzYQU.SML8KjC4vJZpUrf5kGZ9UWiwCSM1\/yi"
+    },
+    {
+        "id": 2,
+        "name": "nirisha",
+        "email": "nirisha@gmail.com",
+        "password": "$2y$10$Wtsrx3Ag7VBu\/8ukAJ6bqeU83DqdN9XfbogxHlE8KYpl5etAiBAp2"
+    },
+    {
+        "id": 3,
+        "name": "Sandhya Chaudhary",
+        "email": "NP03CS4A240254@heraldcollege.edu.np",
+        "password": "$2y$10$rv0qK0UlKm2ks2fIJqvzAO\/W9w\/jFe79GW9HGbGbkaOnzrdbvsgy2"
+    }
+]
